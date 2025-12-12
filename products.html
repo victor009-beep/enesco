@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products - Enesco Investment</title>
+    <link rel="stylesheet" href="styling.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+<!-- Navigation Bar -->
+<header class="navbar">
+    <div class="logo">Enesco Investment</div>
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="products.html" class="active">Products</a></li>
+            <li><a href="branches.html">Branches</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<header>
+    <h1>Our Products</h1>
+</header>
+
+<!-- Search Bar -->
+<section class="search-section">
+    <div class="search-container">
+        <input type="text" id="productSearch" placeholder="Search for a product...">
+        <ul id="searchDropdown" class="dropdown-list"></ul>
+    </div>
+</section>
+
+<!-- Product Grid -->
+<section class="product-grid" id="productGrid">
+
+    <!-- EACH PRODUCT NOW HAS A CORRECT ID -->
+
+    <div class="product-card" id="travigator">
+        <img src="images/travigator.jpg" alt="Travigator">
+        <h3>Travigator</h3>
+        <p>High-quality motorcycle regulator.</p>
+        <button class="order-btn" onclick="orderNow('Travigator')">Order Now</button>
+    </div>
+
+    <div class="product-card" id="crankshaft">
+        <img src="images/cran shaft.jpg" alt="Crankshaft">
+        <h3>Crankshaft</h3>
+        <p>Strong and reliable crankshaft for engines.</p>
+        <button class="order-btn" onclick="orderNow('Crankshaft')">Order Now</button>
+    </div>
+
+    <div class="product-card" id="sparkplug">
+        <img src="images/plug.jpg" alt="Spark Plug">
+        <h3>Spark Plug</h3>
+        <p>Ensures smooth ignition performance.</p>
+        <button class="order-btn" onclick="orderNow('Spark Plug')">Order Now</button>
+    </div>
+
+    <div class="product-card" id="starterkit">
+        <img src="images/starter.jpg" alt="Starter Kit">
+        <h3>Starter Kit</h3>
+        <p>Complete and durable starter kit.</p>
+        <button class="order-btn" onclick="orderNow('Starter Kit')">Order Now</button>
+    </div>
+
+    <div class="product-card" id="sockets">
+        <img src="images/suckets.jpg" alt="Sockets">
+        <h3>Sockets</h3>
+        <p>Durable electrical sockets.</p>
+        <button class="order-btn" onclick="orderNow('Sockets')">Order Now</button>
+    </div>
+
+    <div class="product-card" id="avr">
+        <img src="images/avr.jpg" alt="AVR">
+        <h3>AVR (Voltage Regulator)</h3>
+        <p>Keeps generator voltage stable.</p>
+        <button class="order-btn" onclick="orderNow('AVR')">Order Now</button>
+    </div>
+
+    <div class="product-card" id="halfengine">
+        <img src="images/half engine.jpg" alt="Half Engine">
+        <h3>Half Engine</h3>
+        <p>High-performance generator/motorcycle engine.</p>
+        <button class="order-btn" onclick="orderNow('Half Engine')">Order Now</button>
+    </div>
+
+    <div class="product-card" id="airbox">
+        <img src="images/air filter.jpg" alt="Air Box">
+        <h3>Air Box</h3>
+        <p>Improves air intake for fuel efficiency.</p>
+        <button class="order-btn" onclick="orderNow('Air Box')">Order Now</button>
+    </div>
+
+    <div class="product-card" id="gasket">
+        <img src="images/gasket.jpg" alt="Gasket">
+        <h3>Gasket</h3>
+        <p>High-quality engine sealing gasket.</p>
+        <button class="order-btn" onclick="orderNow('Gasket')">Order Now</button>
+    </div>
+
+    <div class="product-card" id="engineblock">
+        <img src="images/block engine.jpg" alt="Engine Block">
+        <h3>Engine Block</h3>
+        <p>Durable engine block for bikes and generators.</p>
+        <button class="order-btn" onclick="orderNow('Engine Block')">Order Now</button>
+    </div>
+
+    <div class="product-card" id="tyre">
+        <img src="images/tire.jpg" alt="Tyre">
+        <h3>Tyre</h3>
+        <p>Strong and durable motorcycle tyre.</p>
+        <button class="order-btn" onclick="orderNow('Tyre')">Order Now</button>
+    </div>
+
+    <div class="product-card" id="bearing">
+        <img src="images/bearing.jpg" alt=" Bearing">
+        <h3>Engine Bearing</h3>
+        <p>Smooth engine and wheel rotation.</p>
+        <button class="order-btn" onclick="orderNow('Bearing')">Order Now</button>
+    </div>
+
+    <div class="product-card" id="shock">
+        <img src="images/shock absorber.jpg" alt="Shock Absorber">
+        <h3>Shock Absorber</h3>
+        <p>Comfortable suspension system.</p>
+        <button class="order-btn" onclick="orderNow('Shock Absorber')">Order Now</button>
+    </div>
+
+    <div class="product-card" id="engineoil">
+        <img src="images/oil.jpg" alt="Engine Oil">
+        <h3>Engine Oil</h3>
+        <p>Premium engine lubricant.</p>
+        <button class="order-btn" onclick="orderNow('Engine Oil')">Order Now</button>
+    </div>
+
+    <div class="product-card" id="brakeshoe">
+        <img src="images/shoe break.jpg" alt="Brake Shoe">
+        <h3>Brake Shoe</h3>
+        <p>Safe and effective braking performance.</p>
+        <button class="order-btn" onclick="orderNow('Brake Shoe')">Order Now</button>
+    </div>
+
+    <div class="product-card" id="chainset">
+        <img src="images/chain and sprocket.jpg" alt="Chain and Sprocket">
+        <h3>Chain & Sprocket</h3>
+        <p>Durable motorcycle chain set.</p>
+        <button class="order-btn" onclick="orderNow('Chain & Sprocket')">Order Now</button>
+    </div>
+
+    <div class="product-card" id="oilseal">
+        <img src="images/oilseal.jpg" alt="Oil Seal">
+        <h3>Oil Seal</h3>
+        <p>Prevents engine oil leakage.</p>
+        <button class="order-btn" onclick="orderNow('Oil Seal')">Order Now</button>
+    </div>
+
+    <div class="product-card" id="boltnut">
+        <img src="images/bot and nut.jpg" alt="Bolt and Nut">
+        <h3>Bolt & Nut</h3>
+        <p>Heavy-duty repair bolts and nuts.</p>
+        <button class="order-btn" onclick="orderNow('Bolt & Nut')">Order Now</button>
+    </div>
+
+    <div class="product-card" id="sidemirror">
+        <img src="images/side mirrror.jpg" alt="Side Mirror">
+        <h3>Side Mirror</h3>
+        <p>Clear and durable motorcycle mirror.</p>
+        <button class="order-btn" onclick="orderNow('Side Mirror')">Order Now</button>
+    </div>
+
+    <div class="product-card" id="exhaust">
+        <img src="images/exsus.jpg" alt="Exhaust Pipe">
+        <h3>Exhaust Pipe</h3>
+        <p>High-quality exhaust system.</p>
+        <button class="order-btn" onclick="orderNow('Exhaust Pipe')">Order Now</button>
+    </div>
+
+    <div class="product-card" id="fueltap">
+        <img src="images/fuel tap.jpg" alt="Fuel Tap">
+        <h3>Fuel Tap</h3>
+        <p>Reliable fuel control tap.</p>
+        <button class="order-btn" onclick="orderNow('Fuel Tap')">Order Now</button>
+    </div>
+
+    <div class="product-card" id="generator">
+        <img src="images/gen.png.jpg" alt="Complete Generator">
+        <h3>Complete Generator</h3>
+        <p>New and Belgium generator sets.</p>
+        <button class="order-btn" onclick="orderNow('Generator')">Order Now</button>
+    </div>
+
+</section>
+
+<!-- More Products Section -->
+<section class="more-products">
+    <h2>More Products Available</h2>
+    <p>We have hundreds of spare parts available. If you need something not listed, request it below.</p>
+</section>
+
+<!-- Order Request Form -->
+<section class="order-form">
+    <h2>Request / Order a Product</h2>
+    <form>
+        <input type="text" placeholder="Enter the item you need..." required><br>
+        <textarea placeholder="Describe your request (optional)"></textarea><br>
+        <button type="submit">Submit Request</button>
+    </form>
+</section>
+
+<!-- SCRIPT SECTION -->
+<script>
+/* PRODUCT LIST FOR SEARCH */
+const products = [
+    { id: "travigator", name: "Travigator", img: "images/travigator.jpg" },
+    { id: "crankshaft", name: "Crankshaft", img: "images/cran shaft.jpg" },
+    { id: "sparkplug", name: "Spark Plug", img: "images/plug.jpg" },
+    { id: "starterkit", name: "Starter Kit", img: "images/starter.jpg" },
+    { id: "sockets", name: "Sockets", img: "images/suckets.jpg" },
+    { id: "avr", name: "AVR Voltage Regulator", img: "images/avr.jpg" },
+    { id: "halfengine", name: "Half Engine", img: "images/half engine.jpg" },
+    { id: "airbox", name: "Air Box", img: "images/air filter.jpg" },
+    { id: "gasket", name: "Gasket", img: "images/gasket.jpg" },
+    { id: "engineblock", name: "Engine Block", img: "images/block engine.jpg" },
+    { id: "tyre", name: "Tyre", img: "images/tire.jpg" },
+    { id: "bearing", name: "Engine Bearing", img: "images/bearing.jpg" },
+    { id: "shock", name: "Shock Absorber", img: "images/shock absorber.jpg" },
+    { id: "engineoil", name: "Engine Oil", img: "images/oil.jpg" },
+    { id: "brakeshoe", name: "Brake Shoe", img: "images/shoe break.jpg" },
+    { id: "chainset", name: "Chain and Sprocket", img: "images/chain and sprocket.jpg" },
+    { id: "oilseal", name: "Oil Seal", img: "images/oilseal.jpg" },
+    { id: "boltnut", name: "Bolt and Nut", img: "images/bot and nut.jpg" },
+    { id: "sidemirror", name: "Side Mirror", img: "images/side mirrror.jpg" },
+    { id: "exhaust", name: "Exhaust Pipe", img: "images/exsus.jpg" },
+    { id: "fueltap", name: "Fuel Tap", img: "images/fuel tap.jpg" },
+    { id: "generator", name: "Complete Generator", img: "images/gen.png.jpg" }
+];
+
+/* LIVE SEARCH DROPDOWN */
+const searchInput = document.getElementById("productSearch");
+const dropdown = document.getElementById("searchDropdown");
+
+searchInput.addEventListener("input", () => {
+
+    const query = searchInput.value.toLowerCase();
+    dropdown.innerHTML = "";
+
+    if (query.length === 0) {
+        dropdown.style.display = "none";
+        return;
+    }
+
+    const filtered = products.filter(p => p.name.toLowerCase().includes(query));
+
+    if (filtered.length === 0) {
+        dropdown.innerHTML = `<li style="padding:10px;text-align:center;color:gray;">No products found</li>`;
+        dropdown.style.display = "block";
+        return;
+    }
+
+    filtered.forEach(item => {
+        const li = document.createElement("li");
+
+        li.innerHTML = `
+            <div class="dropdown-row">
+                <img src="${item.img}">
+                <span>${item.name}</span>
+            </div>
+        `;
+
+        li.addEventListener("click", () => {
+            searchInput.value = item.name;
+            dropdown.style.display = "none";
+
+            const target = document.getElementById(item.id);
+            if (target) {
+                target.scrollIntoView({ behavior: "smooth", block: "center" });
+                target.classList.add("highlight");
+
+                setTimeout(() => target.classList.remove("highlight"), 2000);
+            }
+        });
+
+        dropdown.appendChild(li);
+    });
+
+    dropdown.style.display = "block";
+});
+
+</script>
+
+<!-- FOOTER -->
+<footer>
+    <p>&copy; 2025 Enesco Investment. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
